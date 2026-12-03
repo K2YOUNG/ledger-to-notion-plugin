@@ -23,6 +23,10 @@ claude plugin install ledger-to-notion@ledger-to-notion
 
 Restart Claude Code, then send a receipt with `/ledger-to-notion:ledger-to-notion` (or just "이 영수증 가계부에 넣어줘").
 
+**All my plugins in one install:** `claude plugin marketplace add K2YOUNG/k2young-skills` and then `claude plugin install all@k2young`. One update keeps them all current ([K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills)).
+
+제 플러그인 전체를 한 번에 설치하려면 [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills)를 보세요.
+
 ## Requirements
 
 - **Claude Code** only. The skill uses Claude's Notion connector, and for the reminder, the Slack connector and cloud routines (`/schedule`).
