@@ -1,3 +1,21 @@
+> **This plugin has moved.** It now lives in [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/ledger-to-notion), together with my other plugins. This repo is archived and gets no more updates.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install ledger-to-notion@k2young      # or all@k2young for every plugin
+> ```
+>
+> Installed from here before? Remove the old copy first so the skill isn't loaded twice: `claude plugin uninstall ledger-to-notion@ledger-to-notion` and `claude plugin marketplace remove ledger-to-notion`.
+
+> **이 플러그인은 이사했습니다.** 이제 [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/ledger-to-notion)에 다른 플러그인들과 함께 있습니다. 이 저장소는 보관(archive)되었고 더 이상 업데이트되지 않습니다.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install ledger-to-notion@k2young      # 전부 설치하려면 all@k2young
+> ```
+>
+> 여기서 설치한 적이 있다면 먼저 예전 것을 지우세요(스킬이 두 번 로드되지 않도록): `claude plugin uninstall ledger-to-notion@ledger-to-notion`, `claude plugin marketplace remove ledger-to-notion`.
+
 # ledger-to-notion
 
 A Claude Code plugin with one skill, **ledger-to-notion**. It reads payment screenshots, receipt photos and PDFs, KakaoTalk or SMS payment notices, and card or bank export files, then adds the transactions as rows to your Notion household ledger (가계부). Every batch is shown as a preview table first, and only the rows you approve are added. It can also send you a daily Slack DM reminder.

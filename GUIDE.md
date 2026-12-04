@@ -1,3 +1,12 @@
+> **This plugin has moved.** It now lives in [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/ledger-to-notion), together with my other plugins. This repo is archived and gets no more updates.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install ledger-to-notion@k2young      # or all@k2young for every plugin
+> ```
+>
+> Installed from here before? Remove the old copy first so the skill isn't loaded twice: `claude plugin uninstall ledger-to-notion@ledger-to-notion` and `claude plugin marketplace remove ledger-to-notion`.
+
 # Getting started with ledger-to-notion
 
 This plugin has one skill, `ledger-to-notion`. Send Claude Code a payment screenshot, a receipt photo or PDF, a KakaoTalk or SMS payment notice, or a card or bank export file, and it reads the transactions and adds them as rows to your Notion household ledger (가계부). Before adding anything it shows a preview table, and only the rows you approve go in. If you want, it also sends you a Slack DM every evening as a reminder.
